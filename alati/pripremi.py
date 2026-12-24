@@ -11,7 +11,7 @@ i u svaku .html stranicu upiše naslov, opis i podatke za dijeljenje.
 
 Treba: Windows s Edgeom, Python i Pillow (pip install pillow). Internet je potreban zbog fonta.
 """
-import base64, datetime, html, os, pathlib, re, subprocess, sys, tempfile
+import base64, datetime, hashlib, html, os, pathlib, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 
@@ -84,6 +84,8 @@ def popuni(t):
     return re.sub(r'(<(\w+)[^<>]*\bdata-k="\w+"[^<>]*>)[^<]*(</\2>)', z, t)
 boja = re.search(r"--brand:(#[0-9a-fA-F]+)", citaj("css/style.css")).group(1)
 q = lambda s: html.escape(s, quote=True)
+# oznaka iz sadržaja slike: kad se slika promijeni, preglednik ne prikazuje staru zapamćenu
+ver = lambda p: f"{p}?v={hashlib.md5(pathlib.Path(p).read_bytes()).hexdigest()[:8]}"
 for f in sorted(KOR.glob("*.html")):
     t = citaj(f); m = re.search(r'<meta property="og:site_name" content="([^"]*)">', t); staro = html.unescape(m.group(1)) if m else "NK Standard"
     nas = html.unescape(re.search(r"<title>(.*?)</title>", t).group(1)).replace(staro, IME)
@@ -92,11 +94,11 @@ for f in sorted(KOR.glob("*.html")):
     if o: t = t.replace(o.group(0), f'<meta name="description" content="{q(op)}">')
     t = re.sub(r'(<meta name="theme-color" content=")[^"]*', lambda x: x.group(1) + boja, t)
     p = WEB + "/" if WEB else ""; adr = p + ("" if f.name == "index.html" else f.name)
-    L = ['<link rel="icon" type="image/png" href="slike/ikona.png">', '<link rel="apple-touch-icon" href="slike/ikona-app.png">',
+    L = [f'<link rel="icon" type="image/png" href="{ver("slike/ikona.png")}">', f'<link rel="apple-touch-icon" href="{ver("slike/ikona-app.png")}">',
          '<meta property="og:type" content="website">', '<meta property="og:locale" content="hr_HR">', f'<meta property="og:site_name" content="{q(IME)}">', f'<meta property="og:title" content="{q(nas)}">']
     if op: L.append(f'<meta property="og:description" content="{q(op)}">')
     if WEB: L += [f'<meta property="og:url" content="{q(adr)}">', f'<link rel="canonical" href="{q(adr)}">']
-    L += [f'<meta property="og:image" content="{q(p)}slike/dijeljenje.jpg">', '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">', '<meta name="twitter:card" content="summary_large_image">']
+    L += [f'<meta property="og:image" content="{q(p)}{ver("slike/dijeljenje.jpg")}">', '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">', '<meta name="twitter:card" content="summary_large_image">']
     t, n = re.subn(r"(<!-- dijeljenje[^>]*-->\n).*?(<!-- /dijeljenje -->)", lambda x: x.group(1) + "\n".join(L) + "\n" + x.group(2), t, flags=re.S)
     if n != 1: sys.exit(f"{f.name}: nema oznake <!-- dijeljenje -->")
     pisi(f, popuni(t))
