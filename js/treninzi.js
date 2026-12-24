@@ -3,7 +3,7 @@
 "use strict";
 var S=NK.sadrzaj,el=NK.el,box=NK.$("trainings"),ch=NK.$("chips"),ALL="Svi uzrasti",cur=ALL,DANI=["Ponedjeljak","Utorak","Srijeda","Četvrtak","Petak","Subota","Nedjelja"];
 /* boje uzrasta istim redom kao CLUB.ages (iste su i na stranici Škola nogometa) */
-var BOJE=["var(--accent)","#0f8f9a","#d6406f","#7b4fd1","#3a78d6","#2a9d63","#f0a02e","#e8553f"];
+var BOJE=["var(--brand)","#0f8f9a","#d6406f","#7b4fd1","#3a78d6","#2a9d63","#f0a02e","#e8553f"];
 function boja(a){var i=CLUB.ages.indexOf(a);return BOJE[i<0?0:i%BOJE.length]}
 /* "18:00 – 19:30" -> [početak, kraj] u minutama */
 function mins(t){return (String(t).match(/\d{1,2}[:.]\d\d/g)||[]).map(function(x){var p=x.split(/[:.]/);return +p[0]*60+ +p[1]})}

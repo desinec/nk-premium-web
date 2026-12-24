@@ -40,7 +40,7 @@ html,body{overflow-x:clip}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:var(--r);box-shadow:0 24px 50px rgba(var(--brand-deep-rgb),.12);padding:0}
 .stat{padding:30px 28px;display:flex;gap:16px;align-items:center;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
-.stat svg{width:42px;height:42px;flex:none;color:var(--accent)}
+.stat svg{width:42px;height:42px;flex:none;color:var(--accent-dark)}
 .stat b{display:block;font:700 2.5rem/1 var(--f-d);color:var(--brand)}
 .stat span{display:block;font:600 .78rem var(--f-b);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:4px}
 @media(max-width:860px){.stats .wrap{grid-template-columns:1fr 1fr;margin-inline:24px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
@@ -56,7 +56,7 @@ html,body{overflow-x:clip}
 .split-body p{color:var(--muted);font-size:1.06rem;max-width:52ch}
 .mini-stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:12px}
 .mini-stats div{display:flex;gap:12px;align-items:center}
-.mini-stats svg{width:40px;height:40px;color:var(--accent)}
+.mini-stats svg{width:40px;height:40px;color:var(--accent-dark)}
 .mini-stats b{font:700 2.6rem/1 var(--f-d);color:var(--brand)}
 .mini-stats span{font:600 .78rem/1.2 var(--f-d);text-transform:uppercase;letter-spacing:.06em;color:var(--brand);max-width:9ch}
 @media(max-width:860px){.split{grid-template-columns:1fr}.split.rev .split-art{order:0}.split-art{min-height:300px}.split-body{padding-block:56px}}
@@ -122,7 +122,7 @@ html,body{overflow-x:clip}
 @keyframes sweep{40%,100%{transform:translateX(120%)}}
 
 /* --- brojke: staklena kartica --- */
-.stats .wrap{background:rgba(236,238,241,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.5);box-shadow:0 30px 70px rgba(var(--brand-deep-rgb),.18)}
+.stats .wrap{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.5);box-shadow:0 30px 70px rgba(var(--brand-deep-rgb),.18)}
 .stat{transition:background .4s var(--ease-out)}
 .stat:hover{background:linear-gradient(180deg,rgba(var(--accent-rgb),.08),transparent)}
 .stat svg{transition:transform .6s var(--ease-out)}
@@ -172,7 +172,7 @@ a.card:hover .ic{transform:scale(1.1) rotate(-6deg);background:rgba(var(--accent
 .cta-marquee span{font:700 clamp(3.5rem,9vw,7.5rem)/1 var(--f-d);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.07);padding-right:.3em}
 
 /* animirani CTA gumb */
-.btn-cta{position:relative;display:inline-flex;align-items:center;gap:14px;padding:12px 28px 12px 12px;border-radius:999px;text-decoration:none;font:600 1.05rem/1 var(--f-b);color:var(--accent-ink);background:linear-gradient(135deg,var(--accent-2),var(--accent) 55%,var(--accent-dark));box-shadow:0 14px 40px rgba(var(--accent-rgb),.4),inset 0 1px 0 rgba(255,255,255,.5);overflow:hidden;isolation:isolate;transition:transform .9s var(--ease-out),box-shadow .8s var(--ease-out);will-change:transform}
+.btn-cta{position:relative;display:inline-flex;align-items:center;gap:14px;padding:12px 28px 12px 12px;border-radius:999px;text-decoration:none;font:600 1.05rem/1 var(--f-b);color:var(--accent-ink);background:linear-gradient(135deg,var(--accent-2),var(--accent) 55%,#dc9f00);box-shadow:0 14px 40px rgba(var(--accent-rgb),.4),inset 0 1px 0 rgba(255,255,255,.5);overflow:hidden;isolation:isolate;transition:transform .9s var(--ease-out),box-shadow .8s var(--ease-out);will-change:transform}
 .btn-cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%);transform:translateX(-120%);animation:sweep 3.2s var(--ease-io) 1s infinite}
 .btn-cta::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,0) 70%);opacity:0;transition:opacity .8s var(--ease-out)}
 .btn-cta:hover::after{opacity:1}
@@ -213,7 +213,7 @@ main .btn:active{transform:translateY(-1px) scale(.97);transition-duration:.15s}
 main .btn.ghost::after{background:#fff}
 main .btn.ghost:hover{color:var(--brand);background:transparent;box-shadow:inset 0 0 0 2px #fff,0 12px 30px rgba(var(--brand-deep-rgb),.25)}
 main .btn.dark{box-shadow:0 10px 26px rgba(var(--brand-rgb,58,127,193),.3)}
-main .btn.dark::after{background:linear-gradient(135deg,var(--accent),var(--accent-dark))}
+main .btn.dark::after{background:linear-gradient(135deg,var(--brand-2),var(--accent-dark))}
 main .btn.dark:hover{box-shadow:0 16px 36px rgba(var(--accent-rgb),.38)}
 main .btn .arrow::after{transition:transform .6s var(--ease-out)}
 main .btn:hover .arrow::after{transform:translateX(6px)}

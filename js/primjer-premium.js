@@ -6,8 +6,8 @@ var D=["116","128","140","152","164"],O=["S","M","L","XL","XXL"];
 window.PRIMJER_PREMIUM={
  tisak:8,dostava:5,
  products:[
-  {id:"dres-domaci",name:"Domaći dres",cat:"Dresovi",art:"dres",price:35,sizes:D.concat(O),print:true,text:"Crveni dres s bijelom lentom, isti kao na utakmicama."},
-  {id:"dres-gostujuci",name:"Gostujući dres",cat:"Dresovi",art:"gost",price:35,sizes:D.concat(O),print:true,text:"Svijetli dres s crvenom lentom za utakmice u gostima."},
+  {id:"dres-domaci",name:"Domaći dres",cat:"Dresovi",art:"dres",price:35,sizes:D.concat(O),print:true,text:"Zeleni dres sa žutom lentom, isti kao na utakmicama."},
+  {id:"dres-gostujuci",name:"Gostujući dres",cat:"Dresovi",art:"gost",price:35,sizes:D.concat(O),print:true,text:"Bijeli dres sa zelenom lentom za utakmice u gostima."},
   {id:"majica-trening",name:"Majica za trening",cat:"Odjeća",art:"trening",price:22,sizes:D.concat(O),print:true,text:"Lagana majica za trening i slobodno vrijeme."},
   {id:"jakna",name:"Gornji dio trenirke",cat:"Odjeća",art:"jakna",price:42,sizes:D.concat(O),print:false,text:"Jakna s visokim ovratnikom i patentnim zatvaračem."},
   {id:"sal",name:"Navijački šal",cat:"Za navijače",art:"sal",price:15,sizes:[],print:false,text:"Pleteni šal s nazivom i grbom kluba."},

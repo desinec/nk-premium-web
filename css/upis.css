@@ -41,10 +41,10 @@
 .fs-opt:hover::before,.fs-opt.act::before{opacity:1;scale:1}
 .fs-opt b{font:800 1.1rem var(--f-d);letter-spacing:.03em;color:var(--brand);background:rgba(var(--brand-rgb),.1);padding:3px 10px;border-radius:999px;transition:background .25s,color .25s}
 .fs-opt:hover b,.fs-opt.act b{background:rgba(255,255,255,.22);color:#fff}
-.fs-opt[aria-selected=true]{color:#fff}
+.fs-opt[aria-selected=true]{color:var(--accent-ink)}
 .fs-opt[aria-selected=true]::before{background:linear-gradient(135deg,var(--accent),var(--accent-2));opacity:1;scale:1}
-.fs-opt[aria-selected=true] b{background:rgba(255,255,255,.25);color:#fff}
-.fs.err .fs-btn{border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.18)}
+.fs-opt[aria-selected=true] b{background:rgba(255,255,255,.25);color:var(--accent-ink)}
+.fs.err .fs-btn{border-color:var(--err);box-shadow:0 0 0 4px rgba(var(--err-rgb),.18)}
 
 /* ---------- koraci na vrhu ---------- */
 .steps-line li{position:relative;transition:background .4s,border-color .4s,color .4s,box-shadow .4s}
@@ -63,7 +63,7 @@
 .form-card label{transition:color .3s}
 .form-card label:focus-within{color:var(--accent-dark)}
 legend{display:flex;align-items:center;gap:10px}
-.lg-n{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font:800 .95rem var(--f-d)}
+.lg-n{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 .95rem var(--f-d)}
 fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--line)}
 .form-card .btn{margin-top:6px}
 
@@ -74,7 +74,7 @@ fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--l
 .fill-bar{display:block;height:8px;margin-top:10px;border-radius:4px;background:#fff;overflow:hidden}
 .fill-bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width .6s cubic-bezier(.16,1,.3,1),background .4s}
 .fill.full{border-color:rgba(var(--accent-rgb),.4);background:rgba(var(--accent-rgb),.05)}
-.fill.full b{color:var(--accent)}
+.fill.full b{color:var(--accent-dark)}
 .fill.full .fill-bar i{background:linear-gradient(90deg,var(--accent),var(--accent-2))}
 
 /* poruka o uzrastu */
@@ -88,7 +88,7 @@ fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--l
 .check{padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);transition:border-color .3s,background .3s}
 .check:hover{border-color:var(--brand-2)}
 .check:has(input:checked){border-color:rgba(var(--accent-rgb),.45);background:rgba(var(--accent-rgb),.05);color:var(--ink)}
-.check input{accent-color:var(--accent)}
+.check input{accent-color:var(--accent-dark)}
 
 /* ---------- desna strana ---------- */
 @media(min-width:901px){.side{position:sticky;top:110px}}
@@ -102,7 +102,7 @@ fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--l
 .next-list::before{content:"";position:absolute;left:15px;top:16px;bottom:16px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
 .next-list li{position:relative;padding-left:46px;counter-increment:n}
 .next-list li::before{content:counter(n);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid var(--brand);color:var(--brand);font:800 1rem var(--f-d)}
-.next-list li:last-child::before{border-color:var(--accent);background:var(--accent);color:#fff}
+.next-list li:last-child::before{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
 .next-list b{display:block;font-weight:700;color:var(--ink)}
 .next-list span{display:block;font-size:.9rem;color:var(--muted)}
 
@@ -113,7 +113,7 @@ fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--l
 /* slanje: skriveno polje za robote, obavijesti i gumb dok se šalje */
 #signup .trap{position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0}
 #s-wait:empty{display:none}
-.send-err{padding:12px 16px;border-radius:12px;background:rgba(var(--accent-rgb),.1);color:var(--accent-dark);font-weight:600;font-size:.92rem}
+.send-err{padding:12px 16px;border-radius:12px;background:rgba(var(--err-rgb),.09);color:var(--err);font-weight:600;font-size:.92rem}
 #s-send:disabled{opacity:.65;cursor:wait;transform:none}
 .confetti{position:absolute;left:50%;top:44px;width:0;height:0;pointer-events:none}
 .confetti i{position:absolute;left:-4px;top:-6px;width:8px;height:12px;border-radius:2px;opacity:0;animation:conf 1.2s cubic-bezier(.2,.7,.3,1) forwards}
@@ -121,4 +121,4 @@ fieldset+fieldset{margin-top:14px;padding-top:22px;border-top:1px dashed var(--l
 @keyframes conf{0%{opacity:1;transform:translate(0,0) rotate(0)}80%{opacity:1}100%{opacity:0;transform:translate(var(--x),calc(var(--y) + 60px)) rotate(var(--r))}}
 #s-back{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin-top:18px;padding:9px 16px;border-radius:999px;font:700 .85rem var(--f-b);color:var(--brand);background:rgba(var(--brand-rgb),.1);border:1.5px solid transparent;transition:transform .3s,border-color .3s}
 #s-back:hover{transform:translateX(-3px);border-color:var(--brand-2)}
-#s-back:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#s-back:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
