@@ -67,7 +67,6 @@ Svaki klub treba svoju kopiju skripte. Ako kod dođe u krive ruke, pokrenite fun
 
 **Artikli** (list „Artikli”): `Veličine` odvojite zarezom, a prazno znači jedna veličina. `Tisak` i `U ponudi` su `da` ili `ne`.
 U `Slika` ide poveznica na fotografiju; bez nje se prikazuje `Crtež` u bojama kluba: `dres`, `gost`, `trening`, `jakna`, `sal`, `kapa`, `vreca` ili `lopta`.
-Šifru `dres-domaci` ne mijenjajte jer na nju vodi gumb „Naruči dres” s Početne.
 
 **Narudžbe**: stižu vama na e-mail i u list „Narudžbe”, a kupac dobije potvrdu s podacima za uplatu. Broj narudžbe je i poziv na broj,
 pa uplatu nađete po njemu. Uplate provjeravate ručno i mijenjate stupac `Status`.
