@@ -1,0 +1,147 @@
+/* Stil za dijelove iz paketa Premium: webshop, košarica, kalendar, recenzije i premium dijelovi Početne.
+   Ikona košarice i prijava na newsletter su na svim stranicama, pa su u css/style.css. */
+
+/* ---------- crteži opreme (js/oprema.js) ---------- */
+.opr{display:block;width:100%;height:auto;overflow:visible}
+.o-v{fill:none;stroke:#7d838f;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.o-n{fill:none;stroke:#000;stroke-opacity:.16;stroke-width:4;stroke-linecap:round}
+.o-t{font-family:var(--f-d);font-weight:900}
+
+/* ---------- svlačionica: artikli vise na šipki ---------- */
+.ws{display:grid;grid-template-columns:repeat(4,1fr);gap:56px 0}
+.pz{all:unset;box-sizing:border-box;position:relative;cursor:pointer;display:flex;flex-direction:column;padding:0 clamp(12px,2vw,28px);text-decoration:none;color:var(--ink)}
+.pz::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(#9da3ae,#5e646f 55%,#3d424b)}
+.pz:first-child::before{border-radius:5px 0 0 5px}.pz:last-child::before{border-radius:0 5px 5px 0}
+.pz:only-child::before{border-radius:5px}
+.pz-i{display:block;padding-top:2px;transform-origin:50% 0;filter:drop-shadow(0 16px 14px rgba(var(--brand-deep-rgb),.22))}
+.pz-i.foto{padding-top:26px;filter:none}.pz-i.foto img{width:100%;aspect-ratio:10/11;object-fit:cover;border-radius:10px}
+.pz:hover .pz-i{animation:njihaj 1.1s ease-in-out}
+@keyframes njihaj{20%{transform:rotate(3.2deg)}45%{transform:rotate(-2.2deg)}70%{transform:rotate(1.1deg)}}
+.pz-t{display:grid;gap:2px;margin-top:20px;padding-left:16px;border-left:5px solid var(--line);transition:border-color .2s}
+.pz:hover .pz-t,.pz:focus-visible .pz-t{border-color:var(--accent)}
+.pz-t b{font:800 1.55rem/1.05 var(--f-d);text-transform:uppercase;color:var(--brand-deep)}
+.pz-c{font-weight:700;color:var(--accent-dark);font-size:1.05rem}
+.pz:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:6px}
+@media(max-width:980px){.ws{grid-template-columns:1fr 1fr;gap:44px 0}}
+@media(max-width:420px){.pz{padding-inline:10px}.pz-t{padding-left:10px}.pz-t b{font-size:1.3rem}}
+
+/* ---------- prozor artikla ---------- */
+.pz-d{border:0;padding:0;margin:auto;width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.pz-d[open]{display:grid;grid-template-columns:1fr 1fr;animation:plIn .3s cubic-bezier(.2,.9,.3,1)}
+.pz-d::backdrop,.kal::backdrop{background:rgba(var(--brand-deep-rgb),.82)}
+.pd-l{display:grid;align-content:center;justify-items:center;gap:20px;padding:36px 32px}
+.pd-a{width:min(100%,370px)}.pd-a .pz-i{filter:drop-shadow(0 24px 30px rgba(0,0,0,.4))}
+.pd-s{display:flex;padding:4px;background:rgba(0,0,0,.35);border-radius:10px}
+.pd-s button{font:700 .92rem var(--f-b);color:#fff;background:none;border:0;border-radius:7px;padding:10px 18px;cursor:pointer}
+.pd-s button[aria-pressed=true]{background:#fff;color:var(--brand-deep)}
+.pd-r{align-content:start;gap:18px;padding:44px 40px 36px}
+.st .pd-r h2{margin:0}
+.pd-r h2,.st .pd-r h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--brand-deep);padding-right:40px;outline:0}
+.pd-o{color:var(--muted)}
+.pd-v{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pd-v legend{font-weight:700;padding:0 0 8px}
+.pd-v label{position:relative;display:block;text-transform:none;letter-spacing:0}
+.pd-v input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;cursor:pointer}
+.pd-v span{display:grid;place-items:center;min-width:52px;height:46px;padding:0 12px;font:700 1rem var(--f-b);color:var(--ink);border:1.5px solid var(--line);border-radius:9px}
+.pd-v input:hover+span{border-color:var(--brand)}
+.pd-v input:checked+span{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;box-shadow:inset 0 -3px 0 var(--accent)}
+.pd-v input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.pd-t{display:grid;grid-template-columns:1fr 96px;gap:12px}
+.pd-t label,.ko-f label,.rc-f label{text-transform:none;letter-spacing:0;font-size:.95rem}
+.pd-t input{text-transform:uppercase}
+.pd-d{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;border-top:1px solid var(--line)}
+.pd-c{font:900 2.4rem/1 var(--f-d);color:var(--brand-deep)}
+.pd-r .btn{justify-self:stretch;justify-content:center;padding-block:18px;font-size:1.02rem}
+.pz-d .pl-x{background:var(--brand-deep)}
+.kol{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:9px;background:#fff}
+.kol button{width:44px;height:44px;border:0;background:none;font:700 1.3rem/1 var(--f-b);color:var(--brand-deep);cursor:pointer}
+.kol button:disabled{opacity:.3;cursor:default}
+.kol output{min-width:26px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.pz-d[open]{grid-template-columns:1fr}.pd-l{padding:22px 20px 18px;gap:12px}.pd-a{width:200px}.pd-r{padding:24px 20px 26px}}
+
+/* ---------- košarica ---------- */
+.ko{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start}
+.ko-l{list-style:none;margin:0;padding:0}
+.ks{display:grid;grid-template-columns:92px 1fr auto 92px;align-items:center;gap:20px;padding:20px 0;border-bottom:1px solid #c6c9cf}
+.ks .pz-i{padding:0;filter:none}.ks .pz-i.foto img{border-radius:8px}
+.ks-t{display:grid;gap:2px;justify-items:start}
+.ks-t b{font:800 1.45rem/1.05 var(--f-d);text-transform:uppercase;color:var(--brand-deep)}
+.ks-t span{color:var(--muted);font-size:.94rem}
+.ks-u,.kal-x{font:600 .92rem var(--f-b);color:var(--ink);background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ks-c{text-align:right;font:900 1.5rem/1 var(--f-d);color:var(--brand-deep)}
+.ko-z{margin:22px 0 0;display:grid;grid-template-columns:1fr auto;gap:8px 20px}
+.ko-z dt{color:var(--muted)}.ko-z dd{margin:0;text-align:right;font-weight:700}
+.ko-z .uk{color:var(--brand-deep);font:900 2rem/1.1 var(--f-d);text-transform:uppercase}
+.ko-f{background:#fff;border-radius:18px;padding:32px;gap:18px}
+.st .ko-f h2{font-size:1.9rem;margin:0}
+.ko-f fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+.ko-f legend{font-weight:800;padding:0 0 8px}
+.izb{display:grid!important;grid-template-columns:22px 1fr auto;align-items:center;gap:12px!important;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;color:var(--ink)!important}
+.izb input{width:20px;height:20px;margin:0;padding:0;accent-color:var(--accent-dark)}
+.izb:has(input:checked){border-color:var(--brand-deep);box-shadow:inset 4px 0 0 var(--accent)}
+.izb:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+.izb small{display:block;font-weight:500;font-size:.88rem;color:var(--muted)}
+.izb.off{opacity:.5;cursor:default}
+.priv{display:grid!important;grid-template-columns:20px 1fr;gap:12px!important;font-weight:500!important;color:var(--ink)!important}
+.priv input{width:20px;height:20px;margin:2px 0 0;padding:0;accent-color:var(--accent-dark)}
+.priv a{font-weight:700}
+.ko-f .btn,.rc-f .btn{justify-self:stretch;justify-content:center;padding-block:18px}
+.btn:disabled{opacity:.65;cursor:wait}
+.zamka{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ko-0{display:grid;justify-items:start;gap:16px}.st .ko-0 h2{margin:0}
+@media(max-width:980px){.ko{grid-template-columns:1fr}}
+@media(max-width:560px){.ks{grid-template-columns:70px 1fr auto;gap:8px 14px}.ks .kol{grid-column:2;justify-self:start}.ks-c{grid-column:3;grid-row:1}.ks .pz-i{grid-row:1/3;align-self:start}.ko-f{padding:24px 18px;margin-inline:-8px}}
+.ok-k{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;background:#fff}
+.ok-l{padding:44px 40px;display:grid;gap:18px;align-content:start}
+.st .ok-l h2{margin:0;outline:0}
+.ok-l dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 22px}.ok-l dt{color:var(--muted)}.ok-l dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.ok-r{display:grid;align-content:center;justify-items:center;gap:16px;padding:40px 32px;text-align:center}
+.ok-r canvas{max-width:100%;height:auto;border-radius:10px;background:#fff}
+@media(max-width:820px){.ok-k{grid-template-columns:1fr}.ok-l{padding:28px 22px}}
+.tekst{max-width:70ch}.tekst p,.tekst li{color:#374151}.tekst p+p{margin-top:12px}.st .tekst h2{font-size:1.8rem;margin:36px 0 10px}.st .tekst h2:first-child{margin-top:0}
+
+/* ---------- kalendar ---------- */
+.kal-b{display:inline-flex;align-items:center;gap:8px;font:700 .9rem var(--f-b);color:var(--accent-dark);background:none;border:0;padding:6px 0;cursor:pointer;text-align:left}
+.kal-b svg{flex:none;width:20px;height:20px}
+.kal-b:hover span{text-decoration:underline;text-underline-offset:3px}
+.nx .kal-b{margin-top:20px;padding:14px 24px;color:var(--brand-deep);background:#fff;border-radius:999px;font-size:1rem}
+.nx .kal-b:hover{background:var(--card)}
+.kal{border:0;margin:auto;padding:30px;width:min(420px,calc(100vw - 32px));border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.kal[open]{display:grid;gap:12px;animation:plIn .3s cubic-bezier(.2,.9,.3,1)}
+.kal h2{font-size:1.9rem;color:var(--brand-deep)}.kal p{color:var(--muted);margin-bottom:8px}
+.kal .btn{justify-content:center}.kal-x{justify-self:center}
+.kal-s{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;margin-top:28px;padding:28px 34px;border-radius:18px}
+.kal-s h3{font-size:1.7rem;margin-bottom:6px}.kal-s p{color:rgba(255,255,255,.86);max-width:52ch}
+.kal-g{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ---------- recenzije ---------- */
+.rcs{columns:2;column-gap:56px}
+.rc{margin:0 0 44px;break-inside:avoid;position:relative;z-index:7;padding-left:28px}
+.rc::before{content:"";position:absolute;left:4px;top:.35em;bottom:.2em;width:8px;background:var(--accent);transform:skewX(-3deg)}
+.rc blockquote{margin:0;font:600 clamp(1.2rem,2vw,1.45rem)/1.45 var(--f-b);color:var(--brand-deep);text-wrap:pretty}
+.rc blockquote::before{content:"„"}.rc blockquote::after{content:"”"}
+.rc figcaption{margin-top:14px;display:flex;flex-wrap:wrap;gap:2px 12px}
+.rc figcaption span{color:var(--muted)}
+@media(max-width:760px){.rcs{columns:1}}
+.rc-w{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:start;margin-top:32px;padding:44px;border-radius:18px;background:#fff}
+.st .rc-w h2{margin:0 0 10px}.rc-w>div p{color:var(--muted)}
+@media(max-width:820px){.rc-w{grid-template-columns:1fr;gap:22px;padding:28px 20px}}
+
+/* ---------- početna: naslovnica s dresom ---------- */
+.hero .hero-kit{display:grid;justify-items:center;gap:22px}
+.hero .hero-crest{width:min(100%,430px)}
+.hero-kit .hero-crest svg{filter:drop-shadow(0 34px 40px rgba(0,0,0,.45))}
+.hero-kit .o-v{stroke:#c3c8d0}
+.hd-f{grid-template-columns:1fr 84px auto;align-items:end;gap:10px;width:min(100%,460px);padding:14px;background:rgba(var(--brand-deep-rgb),.72);border-radius:14px}
+.hd-f label{color:#fff;text-transform:none;letter-spacing:0;font-size:.88rem;gap:5px}
+.hd-f input{border-color:transparent;text-transform:uppercase;font-weight:700;padding:12px}
+.hd-f input::placeholder{text-transform:none;font-weight:500;color:#767c88}
+.hd-f .btn{height:50px;padding:0 20px;white-space:nowrap}
+@media(max-width:860px){.hero .hero-crest{order:0;width:250px;justify-self:center}.hero .wrap{gap:36px;padding-bottom:64px}.hero-kit{margin-top:4px}}
+@media(max-width:460px){.hd-f{grid-template-columns:1fr 76px}.hd-f .btn{grid-column:1/-1;justify-content:center}}
+.h-match{padding-block:56px 0}.h-match .nx{margin:0}
+.h-shop{padding-block:88px 96px}
+.h-shop .ws{position:relative;z-index:7}
+.h-rec{background:var(--card);border-top:1px solid var(--line)}
+.h-rec .rcs{columns:3}
+@media(max-width:980px){.h-rec .rcs{columns:1}}

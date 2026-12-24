@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slanje sadržaja – NK Premium</title>
+<meta name="description" content="Stranica za klub.">
+<meta name="robots" content="noindex,nofollow">
+<!-- dijeljenje: slaže alati/pripremi.py -->
+<link rel="icon" type="image/png" href="slike/ikona.png">
+<link rel="apple-touch-icon" href="slike/ikona-app.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:site_name" content="NK Premium">
+<meta property="og:title" content="Slanje sadržaja – NK Premium">
+<meta property="og:description" content="Stranica za klub.">
+<meta property="og:url" content="https://desinec.github.io/nk-premium-web/posalji.html">
+<link rel="canonical" href="https://desinec.github.io/nk-premium-web/posalji.html">
+<meta property="og:image" content="https://desinec.github.io/nk-premium-web/slike/dijeljenje.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /dijeljenje -->
+<meta name="theme-color" content="#2a2d34">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/standard.css">
+</head>
+<body data-page="posalji">
+
+<div data-include="header"></div>
+
+<main>
+<div class="st-hero"><div class="wrap">
+ <div class="crumbs"><a href="index.html">Početna</a> / Slanje sadržaja</div>
+ <h1>Slanje sadržaja</h1>
+ <p>Pošaljite nam novosti, termine ili fotografije, a mi ih objavljujemo na stranici.</p>
+</div></div>
+
+<section class="st"><div class="wrap">
+ <div class="ps">
+  <!-- 1. kod kluba -->
+  <form class="ps-card" id="ps-login" hidden>
+   <h2>Prijava</h2>
+   <label for="ps-kod">Kod kluba<input id="ps-kod" required autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+   <label for="ps-ime">Vaše ime<input id="ps-ime" required maxlength="80" autocomplete="name"></label>
+   <p class="err" id="ps-login-err" role="alert" hidden></p>
+   <button class="btn" type="submit">Nastavi</button>
+  </form>
+  <!-- 2. što se šalje -->
+  <div class="ps-card" id="ps-pick" hidden><h2>Što šaljete?</h2><div class="ps-types" id="ps-types"></div></div>
+  <!-- 3. obrazac (polja slaže js/posalji.js) -->
+  <div class="ps-card" id="ps-box" hidden>
+   <button type="button" class="ps-back" id="ps-back">← Natrag</button>
+   <h2 id="ps-title"></h2>
+   <form id="ps-form">
+    <div id="ps-fields" style="display:grid;gap:16px"></div>
+    <p class="err" id="ps-err" role="alert" hidden></p>
+    <p class="note" id="ps-wait" role="status"></p>
+    <button class="btn" id="ps-send" type="submit">Pošalji</button>
+   </form>
+  </div>
+  <!-- 4. potvrda -->
+  <div class="ps-card" id="ps-done" tabindex="-1" hidden><h2>Zaprimljeno, hvala!</h2><p id="ps-done-t"></p><button type="button" class="btn dark more" id="ps-again">Pošalji još nešto</button></div>
+ </div>
+</div></section>
+</main>
+
+<div data-include="footer"></div>
+
+<script src="js/club.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/site.js"></script>
+<script src="js/primjer.js"></script>
+<script src="js/sadrzaj.js"></script>
+<script src="js/posalji.js"></script>
+</body>
+</html>

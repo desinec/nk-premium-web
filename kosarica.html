@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Košarica – NK Premium</title>
+<meta name="description" content="Narudžba iz webshopa kluba NK Premium.">
+<!-- dijeljenje: slaže alati/pripremi.py -->
+<link rel="icon" type="image/png" href="slike/ikona.png">
+<link rel="apple-touch-icon" href="slike/ikona-app.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:site_name" content="NK Premium">
+<meta property="og:title" content="Košarica – NK Premium">
+<meta property="og:description" content="Narudžba iz webshopa kluba NK Premium.">
+<meta property="og:url" content="https://desinec.github.io/nk-premium-web/kosarica.html">
+<link rel="canonical" href="https://desinec.github.io/nk-premium-web/kosarica.html">
+<meta property="og:image" content="https://desinec.github.io/nk-premium-web/slike/dijeljenje.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /dijeljenje -->
+<meta name="theme-color" content="#2a2d34">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/standard.css">
+<link rel="stylesheet" href="css/premium.css">
+</head>
+<body data-page="kosarica">
+
+<div data-include="header"></div>
+
+<main>
+<div class="st-hero" style="--img:url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1800&q=70&auto=format&fit=crop')"><div class="wrap">
+ <div class="crumbs"><a href="index.html">Početna</a> / Košarica</div>
+ <h1>Košarica</h1>
+ <p>Provjerite artikle i pošaljite narudžbu.</p>
+</div></div>
+
+<section class="st"><div class="wrap">
+ <div class="ko-0" id="ko-prazna" hidden><h2 class="hd">Košarica je prazna</h2><a class="btn" href="webshop.html">Odaberi opremu</a></div>
+ <div class="ko" id="ko" hidden>
+  <div>
+   <ul class="ko-l" id="ko-s"></ul>
+   <dl class="ko-z"><dt>Artikli</dt><dd id="ko-roba"></dd><dt>Dostava</dt><dd id="ko-dost"></dd><dt class="uk">Ukupno</dt><dd class="uk" id="ko-uk"></dd></dl>
+  </div>
+  <form class="ko-f" id="ko-f">
+   <h2>Podaci za narudžbu</h2>
+   <label>Ime i prezime<input name="ime" required maxlength="80" autocomplete="name"></label>
+   <div class="f2"><label>E-mail<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+   <label>Telefon<input name="telefon" type="tel" required maxlength="40" autocomplete="tel"></label></div>
+   <fieldset><legend>Kako želite preuzeti?</legend>
+    <label class="izb"><input type="radio" name="preuzimanje" value="klub" checked><span>U klubu<small>Javit ćemo vam kad je spremno</small></span><b>besplatno</b></label>
+    <label class="izb"><input type="radio" name="preuzimanje" value="posta"><span>Poštom<small>Šaljemo nakon uplate</small></span><b id="ko-pc"></b></label>
+   </fieldset>
+   <label id="ko-adresa" hidden>Adresa za dostavu<input name="adresa" maxlength="200" autocomplete="street-address" placeholder="Ulica i broj, poštanski broj i mjesto"></label>
+   <fieldset><legend>Kako želite platiti?</legend>
+    <label class="izb"><input type="radio" name="placanje" value="uplata" checked><span>Barkodom u aplikaciji banke<small>Barkod dobijete odmah nakon narudžbe</small></span></label>
+    <label class="izb"><input type="radio" name="placanje" value="preuzimanje"><span>Pri preuzimanju u klubu</span></label>
+   </fieldset>
+   <label>Napomena (nije obavezno)<textarea name="napomena" rows="2" maxlength="500"></textarea></label>
+   <input class="zamka" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <label class="priv"><input type="checkbox" required><span>Prihvaćam <a href="uvjeti-kupnje.html" target="_blank">uvjete kupnje</a>. Artikli s imenom i brojem izrađuju se po narudžbi i ne mogu se vratiti.</span></label>
+   <p class="err" id="ko-err" role="alert" hidden></p>
+   <button class="btn" id="ko-b" type="submit">Naruči uz obvezu plaćanja</button>
+  </form>
+ </div>
+ <div class="ok-k" id="ko-ok" hidden>
+  <div class="ok-l">
+   <h2 id="ok-h" tabindex="-1"></h2><p id="ok-p"></p>
+   <dl><dt>Broj narudžbe</dt><dd id="ok-n"></dd><dt>Iznos</dt><dd id="ok-u"></dd><dt>Preuzimanje</dt><dd id="ok-d"></dd></dl>
+   <a class="link" href="webshop.html">Natrag u webshop</a>
+  </div>
+  <div class="ok-r pitch">
+   <div class="ok-r" id="ok-uplata" style="padding:0"><canvas id="ok-bc" width="10" height="10"></canvas><p id="ok-bt">Skenirajte barkod u aplikaciji svoje banke.</p>
+    <p><span id="ok-prim"></span><br><span id="ok-iban"></span><br>Poziv na broj: <span id="ok-ref"></span></p></div>
+   <p id="ok-gotovina">Platite u klubu kad preuzmete narudžbu.</p>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<div data-include="footer"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bwip-js/3.4.3/bwip-js-min.js"></script>
+<script src="js/club.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/site.js"></script>
+<script src="js/oprema.js"></script>
+<script src="js/primjer-premium.js"></script>
+<script src="js/trgovina.js"></script>
+<script src="js/kosarica.js"></script>
+</body>
+</html>
