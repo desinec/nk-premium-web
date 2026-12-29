@@ -1,0 +1,24 @@
+/* Dizajn 7: Dan utakmice. Utakmica u prvom planu, uredan stupac sadržaja i pregled sa strane. */
+html.dz7{--f-d:"Schibsted Grotesk",system-ui,sans-serif;--f-b:"Schibsted Grotesk",system-ui,sans-serif;--hw:700;--hls:-.05em;--hlh:.98;
+ --bg:#f2f5f3;--card:#e5ebe7;--sf:#fff;--ink:#0c241a;--muted:#4d6056;--line:#d1dcd5;--l2:#b6c6bc;--ac:#0f6b45;--rad:12px;--rbtn:8px;--rf:8px;
+ --n-bg:#0b5d3b;--n-ink:#fff;--n-line:transparent;--n-act:#ffd451;--n-menu:#0b5d3b;--n-menuink:#fff;--p-bg:#06382a;--tb-bg:#0b5d3b;--tb-ov:linear-gradient(90deg,rgba(11,93,59,.96) 30%,rgba(11,93,59,.5));--tb-inv:#0b5d3b;--f-bg:#06382a;--b-bg:#f2b705;--b-ink:#0c241a;--nl-bg:#06382a;--nl-ink:#fff}
+.dz7 .topbar{display:none}
+.dz7 .hero7{background:#0b5d3b;color:#fff;padding:clamp(20px,4vh,44px) 0 0;overflow:clip}.dz7 .hero7::after{content:"";position:absolute;inset:auto 0 0;height:120px;background:var(--bg)}.dz7 .hero7 .wrap{position:relative;z-index:1}
+.dz7 .hero7 h1{font-size:clamp(3.4rem,min(12.4vw,22vh),11rem);line-height:.84;letter-spacing:-.08em;margin-left:-.05em;white-space:nowrap;font-weight:800}
+.dz7 .dn{display:flex;justify-content:space-between;align-items:end;gap:20px 50px;flex-wrap:wrap;margin:clamp(20px,3.4vh,34px) 0 clamp(24px,4vh,42px)}.dz7 .tdj{font-size:1.3rem;font-weight:600;letter-spacing:-.02em;color:#ffd451}.dz7 .uv{max-width:54ch;margin-top:4px;line-height:1.55}
+.dz7 .nx{border-radius:16px;padding-block:clamp(28px,4vw,52px)}.dz7 .nx-c b{font-size:clamp(2.8rem,8.6vw,6.8rem);letter-spacing:-.07em}
+.dz7 .dva7{display:grid;grid-template-columns:220px 1fr;gap:clamp(36px,6vw,90px);padding-top:clamp(48px,6vw,84px)}
+.dz7 aside nav{position:sticky;top:calc(var(--bar-h) + 36px);display:grid;border-left:2px solid var(--l2)}
+.dz7 aside a{padding:11px 0 11px 20px;margin-left:-2px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;line-height:1.25;font-weight:500;transition:color .3s,border-color .3s}.dz7 aside a:hover{color:var(--ink)}.dz7 aside a.on{color:var(--ink);border-color:var(--ac);font-weight:700}
+.dz7 .d7{padding:0 0 clamp(64px,8vw,116px);scroll-margin-top:calc(var(--bar-h) + 30px)}
+.dz7 main h2{font-size:clamp(2.2rem,4.8vw,4.1rem);letter-spacing:-.06em}
+.dz7 .dvo{display:grid;grid-template-columns:1.4fr 1fr;gap:26px clamp(28px,4vw,60px);margin-top:22px}.dz7 .dvo .x-p{margin-bottom:22px}.dz7 .dvo .x-st{flex-direction:column;gap:18px;border-left:1px solid var(--l2);padding-left:clamp(20px,2.6vw,36px)}.dz7 .dvo dd{font-size:clamp(3.2rem,5.6vw,5rem);letter-spacing:-.075em;line-height:.9}
+.dz7 .d7 .x-slika{aspect-ratio:16/8.4;border-radius:14px;margin-bottom:30px}.dz7 .tok{min-width:0}.dz7 #h-shop{grid-template-columns:repeat(4,1fr)}.dz7 #h-shop .pz-t b{font-size:1.05rem}
+.dz7 ul{list-style:none;margin:28px 0 0;padding:0}.dz7 .tok li a{display:grid;grid-template-columns:44px 1fr 1.5fr;gap:18px;align-items:center;padding:22px 12px;border-top:1px solid var(--l2);color:var(--ink);text-decoration:none;transition:background .35s}.dz7 .tok li svg{width:30px;height:30px;color:var(--ac)}.dz7 .tok li b{font-size:1.35rem;font-weight:700;letter-spacing:-.04em;line-height:1.1}.dz7 .tok li span{color:var(--muted)}
+@media(hover:hover){.dz7 .tok li a:hover{background:#fff}}
+.dz7 #h-news{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.dz7 .rcs{columns:2!important}.dz7 #h-rec-s{padding-bottom:20px;background:none;border:0}
+.dz7 .kr{background:#0b5d3b;color:#fff}.dz7 .kr .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:28px 60px;align-items:end}.dz7 .kr h2{font-size:clamp(3rem,8.6vw,7.8rem);line-height:.86}.dz7 .kr p{margin-bottom:20px;font-size:1.1rem;line-height:1.55}
+@media(max-width:980px){.dz7 .dva7{display:block}.dz7 aside{display:none}.dz7 #h-shop{grid-template-columns:1fr 1fr}.dz7 .kr .wrap{grid-template-columns:1fr}}
+@media(max-width:640px){.dz7 .hero7 h1{white-space:normal;font-size:21vw}.dz7 .dvo{grid-template-columns:1fr}.dz7 .dvo .x-st{flex-direction:row;border:0;padding:0;gap:40px}.dz7 .tok li a{grid-template-columns:36px 1fr;padding-inline:0;gap:6px 14px}.dz7 .tok li span{grid-column:2}.dz7 #h-news{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.dz7 .rcs{columns:1!important}}

@@ -1,0 +1,8 @@
+/* birač dizajna, samo za pregled na grani "dizajn" */
+.dz-birac{position:fixed;left:50%;bottom:14px;z-index:90;transform:translateX(-50%);display:flex;align-items:stretch;border-radius:999px;overflow:hidden;background:rgba(18,18,20,.86);color:#fff;font:600 13px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;text-transform:none;box-shadow:0 8px 28px rgba(0,0,0,.28);white-space:nowrap}
+.dz-birac a{display:flex;align-items:center;gap:7px;padding:11px 14px;color:#fff!important;text-decoration:none!important}
+.dz-birac a:hover{background:rgba(255,255,255,.14)}
+.dz-birac a:not(.ime){font-size:18px;padding-inline:15px}
+.dz-birac b{font-weight:600;opacity:.65}
+@media(max-width:760px){.dz-birac{bottom:92px}}
+@media print{.dz-birac{display:none}}

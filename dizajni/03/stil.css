@@ -1,0 +1,29 @@
+/* Dizajn 3: Izlog. Svijetla trgovina, police i meko svjetlo odozgo. */
+html.dz3{--f-d:"Albert Sans",system-ui,sans-serif;--f-b:"Albert Sans",system-ui,sans-serif;--hw:600;--hls:-.045em;--hlh:1.02;
+ --bg:#f3f6f4;--card:#e6ece8;--sf:#fff;--ink:#10261c;--muted:#52635a;--line:#d5dfd9;--l2:#bccac2;--ac:#0f6b45;--rad:20px;--rbtn:999px;--rf:12px;
+ --n-line:transparent;--p-bg:#0b4a31;--f-bg:#0a3324;--b-bg:#0b5d3b;--nl-bg:#dfe8e2;--nl-ink:#10261c}
+.dz3 .topbar{display:none}.dz3 .bar.sc{border-color:var(--line)}
+.dz3 .hero3{padding:clamp(24px,5vh,56px) 0 0}
+.dz3 .gor{display:grid;grid-template-columns:1.25fr 1fr;gap:26px clamp(36px,6vw,90px);align-items:end;margin-bottom:clamp(28px,5vh,56px)}
+.dz3 .gor h1{font-size:clamp(3.6rem,9.8vw,8.8rem);line-height:.86;letter-spacing:-.07em}
+.dz3 .tdj{font-weight:600;font-size:1.25rem;letter-spacing:-.02em}.dz3 .uv{color:var(--muted);line-height:1.6;margin:6px 0 20px}
+/* izlog: osvijetljena vitrina s policom */
+.dz3 .izl{background:radial-gradient(ellipse 60% 70% at 50% 0,#fff,transparent),linear-gradient(#dfe8e2 0 72%,#cddad2 72%);padding-block:clamp(26px,3.4vw,44px) clamp(30px,4vw,52px)}
+.dz3 .izl .glv{margin-bottom:22px}.dz3 .izl .glv h2{font-size:clamp(1.6rem,2.6vw,2.2rem)!important}
+.dz3 #h-shop{gap:16px}.dz3 #h-shop .pz{background:rgba(255,255,255,.74);border-radius:18px;padding:22px clamp(14px,1.8vw,26px) 20px;transition:background .4s}
+.dz3 #h-shop .pz-t{margin-top:12px;grid-template-columns:1fr auto;align-items:baseline;gap:4px 12px}.dz3 #h-shop .pz-t b{font-size:1.08rem}.dz3 #h-shop .pz-c{white-space:nowrap}
+.dz3 #h-shop .pz-i{transition:transform .7s var(--ez);animation:none!important}
+@media(hover:hover){.dz3 #h-shop .pz:hover{background:#fff}.dz3 #h-shop .pz:hover .pz-i{transform:translateY(-6px)}}
+.dz3 .ut{padding-bottom:0}
+.dz3 main h2{font-size:clamp(2.4rem,5.4vw,4.7rem);letter-spacing:-.06em}
+.dz3 .skl .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}.dz3 .skl figure{border-radius:24px;aspect-ratio:5/4.4}.dz3 .skl .x-p{margin:20px 0 26px}.dz3 .skl .x-st{margin-bottom:28px}
+.dz3 .sve{background:var(--card)}.dz3 .sve .x-p{max-width:32ch}
+.dz3 .pol3{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.dz3 .pol3 a{display:flex;flex-direction:column;align-items:flex-start;background:var(--sf);border-radius:20px;padding:14px 14px 24px;text-decoration:none;color:var(--ink)}
+.dz3 .k3{display:grid;place-items:center;width:100%;aspect-ratio:1.25;border-radius:12px;background:radial-gradient(ellipse 70% 80% at 50% 10%,#fff,#e6ece8);color:var(--ac);margin-bottom:20px}.dz3 .k3 svg{width:64px;height:64px;stroke-width:1.4;transition:transform .7s var(--ez)}
+.dz3 .pol3 b{font-size:1.4rem;letter-spacing:-.04em;line-height:1.1;padding-inline:10px}.dz3 .pol3 a>span:not(.k3){flex:1;color:var(--muted);margin:8px 0 14px;padding-inline:10px;line-height:1.5}.dz3 .pol3 i{font-style:normal;margin-left:10px}
+@media(hover:hover){.dz3 .pol3 a:hover .k3 svg{transform:scale(1.12)}}
+.dz3 .klb{text-align:center}.dz3 .klb .x-p{margin:22px auto 34px}.dz3 .klb .x-st{justify-content:center;gap:20px clamp(40px,9vw,140px);margin-bottom:30px}.dz3 .klb dd{font-size:clamp(4rem,10vw,8.4rem);letter-spacing:-.085em;line-height:.88;color:var(--ac)}
+.dz3 .nov{padding-top:0}.dz3 .rec{background:var(--card)}
+.dz3 .kr{padding-top:0}.dz3 .kr3{display:grid;grid-template-columns:1.4fr 1fr;gap:26px 60px;align-items:end;background:#0b4a31;color:#fff;border-radius:28px;padding:clamp(34px,6vw,84px)}.dz3 .kr3 h2{font-size:clamp(2.8rem,7vw,6.2rem)}.dz3 .kr3 p{margin-bottom:20px;line-height:1.55;font-size:1.1rem}.dz3 .kr3 .btn{background:#f2b705;color:#10261c}
+@media(max-width:860px){.dz3 .gor,.dz3 .skl .wrap,.dz3 .kr3{grid-template-columns:1fr}.dz3 .pol3{grid-template-columns:1fr 1fr}.dz3 #h-shop .pz-t{grid-template-columns:1fr}.dz3 .gor h1{font-size:clamp(3.8rem,18vw,8rem)}}
+@media(max-width:480px){.dz3 .pol3{grid-template-columns:1fr}.dz3 .k3{aspect-ratio:2.2}}

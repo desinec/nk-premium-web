@@ -5,6 +5,7 @@
    ========================================================= */
 (function(){
 "use strict";
+if(window.DZ&&DZ.n)return; /* odabrani dizajn ima svoje, mirnije učinke */
 var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var fine = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 function each(sel, fn){ Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }

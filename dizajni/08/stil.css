@@ -1,0 +1,30 @@
+/* Dizajn 8: Galerija. Bijeli zidovi, zeleni salon i uokvirene fotografije sa sjenom. */
+html.dz8{--f-d:"Cormorant Garamond",Georgia,serif;--f-b:"Karla",system-ui,sans-serif;--hw:500;--hls:-.035em;--hlh:.96;
+ --bg:#f6f8f6;--card:#e9eeea;--sf:#fff;--ink:#16291f;--muted:#53645a;--line:#d6dfd9;--l2:#bccac1;--ac:#0f6b45;--rad:2px;--rbtn:0px;--rf:2px;--k-sj:none;
+ --n-line:transparent;--p-bg:#124532;--f-bg:#0c3021;--b-bg:#124532;--nl-bg:#e0e8e2;--nl-ink:#16291f;--h1:clamp(3.6rem,10vw,8.6rem)}
+.dz8 body{font-size:1.05rem}.dz8 .topbar{display:none}.dz8 .bar.sc{border-color:var(--line)}.dz8 .brand b{font-size:1.5rem}
+/* okvir: tanko drvo, bijeli paspartu, sjena na zidu od svjetla odozgo */
+.dz8 .okv8{margin:0;padding:clamp(14px,2.2vw,34px);background:#fff;border:5px solid #22322a;box-shadow:inset 0 0 0 1px #dfe5e1,inset 0 5px 9px rgba(0,0,0,.13),0 3px 4px rgba(22,41,31,.18),0 26px 36px -8px rgba(22,41,31,.28)}.dz8 .okv8 img{display:block;width:100%;height:100%;object-fit:cover}
+.dz8 .okv8.g{border-color:#c39a3c}
+.dz8 .hero8{padding:clamp(20px,4vh,48px) 0 clamp(56px,8vh,90px);background:linear-gradient(var(--bg),#eef2ef)}
+.dz8 .hero8 .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,7vw,110px);align-items:center;min-height:min(calc(100vh - 220px),680px)}
+.dz8 .hero8 h1{font-size:clamp(4.4rem,11vw,10rem);line-height:.8;letter-spacing:-.05em}.dz8 .tdj{font:italic 500 1.8rem/1.2 var(--f-d);margin-top:26px}.dz8 .uv{color:var(--muted);max-width:42ch;margin:10px 0 28px;line-height:1.65}.dz8 .x-acts{align-items:center;gap:24px}
+.dz8 .g img{aspect-ratio:4/3}
+.dz8 .ut{padding-bottom:0}
+.dz8 main h2{font-size:clamp(3rem,7.4vw,6.6rem);letter-spacing:-.05em;line-height:.88}
+.dz8 .klb{padding-block:clamp(90px,13vw,190px)}.dz8 .klb .wrap{display:grid;grid-template-columns:1.25fr 1fr .62fr;gap:clamp(28px,4.4vw,66px);align-items:center}.dz8 .a img{aspect-ratio:4/3}.dz8 .b{align-self:end;transform:translateY(24px)}.dz8 .b img{aspect-ratio:3/4;object-position:78% 50%}.dz8 .b.rv.in{transform:translateY(40px)}
+.dz8 .tk8 h2{font-size:clamp(2.7rem,5vw,4.6rem)}.dz8 .tk8 .x-p{margin:22px 0;font-size:1.06rem}
+/* zeleni salon s brojevima */
+.dz8 .brj{background:#124532;color:#f6f8f6}.dz8 .brj .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}.dz8 .brj dd{margin:0;font:500 clamp(3.6rem,8.4vw,7.6rem)/.9 var(--f-d);letter-spacing:-.05em}.dz8 .brj dt{margin-top:12px;color:#cbdcd2}
+.dz8 .skl{padding-block:clamp(90px,13vw,190px)}.dz8 .skl .wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(36px,7vw,110px);align-items:center}.dz8 .c img{aspect-ratio:3/2}
+.dz8 .shop{background:var(--card)}
+.dz8 .sve .x-p{margin-top:18px}.dz8 .kat{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3.4vw,50px);margin-top:clamp(44px,6vw,84px)}.dz8 .kat a{display:flex;flex-direction:column;align-items:flex-start;color:var(--ink);text-decoration:none}.dz8 .kat a:nth-child(even){padding-top:44px}.dz8 .kat .okv8{width:100%;padding:14px;margin-bottom:26px}.dz8 .kat img{aspect-ratio:4/5}.dz8 .kat a:nth-child(2) img{object-position:80% 50%}
+.dz8 .kat b{font:500 1.95rem/1 var(--f-d);letter-spacing:-.035em}.dz8 .kat span{flex:1;color:var(--muted);margin:10px 0 14px;line-height:1.5}.dz8 .kat i{font-style:normal}
+.dz8 .rec{background:var(--card)}.dz8 .rc blockquote{font:italic 500 1.65rem/1.25 var(--f-d)}
+.dz8 .kr{text-align:center;padding-block:clamp(110px,14vw,210px)}.dz8 .kr h2{font-size:clamp(3.8rem,11.4vw,10.4rem)}.dz8 .kr .x-p{margin:26px auto 30px}
+@media(max-width:980px){.dz8 .klb .wrap{grid-template-columns:1fr 1fr}.dz8 .klb .b{display:none}}
+@media(max-width:860px){.dz8 .hero8 .wrap,.dz8 .klb .wrap,.dz8 .skl .wrap{grid-template-columns:1fr}.dz8 .brj .wrap,.dz8 .kat{grid-template-columns:1fr 1fr}.dz8 .kat a:nth-child(even){padding-top:0}.dz8 .hero8 h1{font-size:clamp(5rem,24vw,10rem)}}
+@media(max-width:460px){.dz8 .kat{grid-template-columns:1fr;gap:44px}.dz8 .kat img{aspect-ratio:4/3}}
+html.dz8 :is(.st-hero,.ok-hero,.sn-hero)::after{border:5px solid #c39a3c;outline:clamp(10px,1.6vw,22px) solid #fff;outline-offset:calc(-5px - clamp(10px,1.6vw,22px));box-shadow:0 26px 36px -8px rgba(22,41,31,.28);margin-bottom:26px}
+html.dz8 :is(.ph,.page-hero){border:0}
+html.dz8 body{font-variant-numeric:lining-nums}

@@ -1,0 +1,25 @@
+/* Dizajn 10: Zlatna linija. Današnji fontovi i boje, jedna crta vodi pogled. */
+html.dz10{--f-d:"Big Shoulders Display","Arial Narrow",sans-serif;--f-b:"Manrope",system-ui,sans-serif;--hw:800;--hls:-.005em;--hlh:.92;--hcase:uppercase;
+ --bg:#f4f7f5;--card:#e8efea;--sf:#fff;--ink:#06382a;--muted:#4d6158;--line:#d3dfd8;--l2:#b7c8be;--ac:#12744a;--rad:18px;--rbtn:999px;--rf:12px;
+ --n-line:transparent;--p-bg:#06382a;--f-bg:#06382a;--b-bg:#0b5d3b;--nl-bg:#0b5d3b;--nl-ink:#fff}
+.dz10 .topbar{display:none}.dz10 .bar.sc{border-color:var(--line)}
+.dz10 .lin10{position:relative;overflow:clip;isolation:isolate}
+.dz10 .zl{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke-linecap:round}.dz10 .z0{stroke:var(--l2);stroke-width:1.5}.dz10 .z1{stroke:#f2b705;stroke-width:clamp(5px,.7vw,10px)}
+.dz10 .hero10{padding:0}.dz10 .hero10 .wrap{min-height:min(calc(100vh - 76px),860px);display:grid;grid-template-columns:1fr minmax(290px,.52fr);gap:28px clamp(30px,4vw,64px);align-items:end;padding-block:30px clamp(60px,12vh,120px)}
+.dz10 .hero10 h1{font-size:clamp(5rem,min(16.4vw,36vh),14.4rem);line-height:.78;font-weight:900;letter-spacing:-.02em}
+.dz10 .tdj{font:800 clamp(1.7rem,2.6vw,2.3rem)/1 var(--f-d);color:var(--ac)}.dz10 .uv{color:var(--muted);line-height:1.65;margin:12px 0 24px}.dz10 .btn.drugi{background:var(--bg)}
+.dz10 .ut{padding-block:0}
+.dz10 main h2{font-size:clamp(3rem,7.6vw,6.6rem);font-weight:900;line-height:1}
+.dz10 .klb .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:36px clamp(36px,6vw,90px);align-items:end}.dz10 .klb .x-p{margin-bottom:20px}.dz10 .klb .x-st{grid-column:1/-1;justify-content:space-between;gap:10px}.dz10 .klb dd{font-size:clamp(6rem,21vw,18rem);font-weight:900;line-height:.76;letter-spacing:-.03em;color:var(--ac)}.dz10 .klb dt{margin-top:20px}
+.dz10 .skl .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}.dz10 .skl figure{border-radius:18px;aspect-ratio:1/1}.dz10 .skl .x-p{margin:20px 0 26px}.dz10 .skl .x-st{margin-bottom:28px}
+.dz10 .sve .x-p{max-width:34ch}.dz10 .cv{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.dz10 .cv a{position:relative;display:flex;flex-direction:column;align-items:flex-start;color:var(--ink);text-decoration:none}
+.dz10 .cv::before{content:none}.dz10 .t10{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 5px #f2b705;color:var(--ac);margin-bottom:22px;transition:background .4s,color .4s}.dz10 .t10 svg{width:34px;height:34px}
+.dz10 .cv b{font:800 1.95rem/1 var(--f-d);text-transform:uppercase}.dz10 .cv a>span:not(.t10){flex:1;color:var(--muted);margin:10px 0 14px;line-height:1.55}.dz10 .cv i{font-style:normal}
+@media(hover:hover){.dz10 .cv a:hover .t10{background:#f2b705;color:#06382a}}
+.dz10 .rec{background:none;border:0}
+.dz10 .kr{text-align:center;padding-block:clamp(130px,17vw,240px) clamp(80px,9vw,130px)}.dz10 .kr svg{width:120px;height:144px;margin:0 auto 26px;display:block}.dz10 .kr h2{font-size:clamp(3.6rem,11vw,10rem)}.dz10 .kr .x-p{margin:18px auto 26px}
+@media(max-width:860px){.dz10 .hero10 .wrap,.dz10 .klb .wrap,.dz10 .skl .wrap{grid-template-columns:1fr}.dz10 .hero10 h1{font-size:clamp(4rem,25.5vw,13rem)}.dz10 .hero10 .wrap{align-content:center}.dz10 .cv{grid-template-columns:1fr 1fr}.dz10 .skl figure{aspect-ratio:4/3}.dz10 .kr svg{width:88px;height:106px}}
+@media(max-width:420px){.dz10 .cv{grid-template-columns:1fr}}
+html.dz10 :is(.ph,.page-hero,.st-hero,.ok-hero,.sn-hero){isolation:isolate}
+html.dz10 :is(.ph,.page-hero,.st-hero,.ok-hero,.sn-hero)::before{content:"";position:absolute;z-index:-1;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 420' preserveAspectRatio='none'%3E%3Cpath d='M860 -20C800 190 960 330 1120 250S1290 60 1420 120' fill='none' stroke='%23f2b705' stroke-width='9'/%3E%3C/svg%3E") 100% 0/100% min(100%,430px) no-repeat;opacity:.9}
+@media(max-width:860px){html.dz10 :is(.ph,.page-hero,.st-hero,.ok-hero,.sn-hero)::before{content:none}html.dz10 :is(.ph,.page-hero,.st-hero,.ok-hero,.sn-hero){border-bottom:5px solid #f2b705}}
